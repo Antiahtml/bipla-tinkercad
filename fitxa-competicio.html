@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fitxa de competició</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #1d2733; --line: #9aa8b6; --soft: #eef3f9; --bg: #ffffff; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #e8eef5; --line: #5d6b7a; --soft: #1f2833; --bg: #11161d; } }
+    :root[data-theme="dark"] { --ink: #e8eef5; --line: #5d6b7a; --soft: #1f2833; --bg: #11161d; }
+    body { font-family: "Nunito", system-ui, sans-serif; color: var(--ink); background: var(--bg); margin: 0; padding: 16px; }
+    .page { max-width: 1000px; margin: 0 auto; }
+    h1 { margin: 0 0 4px; font-size: 24px; }
+    p { margin: 0 0 12px; }
+    .wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 14px; }
+    th, td { border: 1px solid var(--line); padding: 6px; text-align: center; height: 30px; }
+    th { background: var(--soft); }
+    td:first-child, td:nth-child(2) { text-align: left; }
+    .btn { font: inherit; font-weight: 700; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--soft); color: var(--ink); cursor: pointer; margin-bottom: 12px; }
+    @media print { .btn { display: none; } body { padding: 0; } @page { size: A4 landscape; margin: 12mm; } table { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>✈️ Competició de vol – Fitxa de resultats</h1>
+    <p>Grup: ________________ &nbsp; Data: ____/____/______ &nbsp; Lloc: ______________________</p>
+    <button class="btn" onclick="print()">🖨️ Imprimeix la fitxa</button>
+    <div class="wrap">
+      <table>
+        <thead>
+          <tr>
+            <th rowspan="2">#</th><th rowspan="2">Equip / alumne</th><th rowspan="2">Pes (g)</th>
+            <th colspan="3">Distància (m)</th><th colspan="3">Temps (s)</th><th rowspan="2">Diana</th>
+            <th rowspan="2">Disseny</th><th rowspan="2">Total punts</th>
+          </tr>
+          <tr><th>1</th><th>2</th><th>3</th><th>1</th><th>2</th><th>3</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px"><b>Puntuació:</b> distància i temps → 1r 10 · 2n 8 · 3r 6 · resta 3 (es compta el millor dels 3 llançaments) ·
+      diana → centre 10, anell 5 · disseny → fins a 10 (vota la classe).</p>
+  </div>
+  <script>
+    const tb = document.getElementById('rows');
+    for (let i = 1; i <= 15; i++) tb.insertAdjacentHTML('beforeend', `<tr><td>${i}</td>${'<td></td>'.repeat(11)}</tr>`);
+  </script>
+</body>
+</html>
