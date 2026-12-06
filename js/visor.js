@@ -18,10 +18,10 @@ function build(g1, g2) {
   const plane = new THREE.Group();
   const m1 = new THREE.Mesh(g1, new THREE.MeshStandardMaterial({ color: 0xf08a24, roughness: .55 }));
   const m2 = new THREE.Mesh(g2, new THREE.MeshStandardMaterial({ color: 0x1f6fd1, roughness: .55 }));
-  // l'ala superior s'imprimeix amb els muntants cap amunt: la girem i la posem damunt dels encaixos
-  m2.rotation.x = Math.PI; m2.position.set(0, 96, 22.6);
+  // l'ala superior s'imprimeix amb els muntants cap amunt: la girem i el bloc de la cabana entra al túnel del fuselatge
+  m2.rotation.x = Math.PI; m2.position.set(-25.91, -118.4, 24.8);
   plane.add(m1, m2);
-  plane.position.set(-90, -82, 0);          // centra l'avió
+  plane.position.set(-7.5, 50, 0);          // centra l'avió
   scene.add(plane);
 
   const grid = new THREE.GridHelper(260, 26, 0x9fb6cc, 0xd5e1ec); grid.rotation.x = Math.PI / 2; grid.position.z = -0.1;
@@ -32,7 +32,7 @@ function build(g1, g2) {
   renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   controls = new OrbitControls(camera, renderer.domElement);
-  controls.target.set(0, 0, 8); controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 1.2;
+  controls.target.set(0, 0, 10); controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 1.2;
   controls.addEventListener('start', () => (controls.autoRotate = false));
   renderer.setAnimationLoop(() => {
     if (!host || !host.isConnected) return;
