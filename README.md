@@ -14,9 +14,7 @@ Pensat per a **STEM de 1r d'ESO** i **Tecnologia de 2n d'ESO**.
 |---|---|
 | `index.html` | La guia interactiva (web). L'alumnat avança amb els botons *Anterior / Següent*. |
 | `js/passos.js` | **Tot el text de la guia.** Per canviar o afegir passos, només cal editar aquest fitxer. |
-| `js/visor.js` | Visor 3D de l'avió muntat (three.js). |
 | `img/` | Captures de pantalla de Tinkercad (interfície en castellà). |
-| `models/` | STL de referència exportats de Tinkercad seguint la guia (peça 1: cos · peça 2: ala de dalt). |
 | `fitxa-competicio.html` | Fitxa imprimible per apuntar els resultats de la competició. |
 
 ## El biplà
@@ -29,7 +27,7 @@ S'imprimeix **sense suports** i després es munta encaixant l'ala de dalt a la d
 | Peça 1: cos | 203 × 171,3 × 6 | Ala de baix (180 mm) i cua (203 mm) en forma d'hexàgon, llarguers en V amb osques de plegat, nervis, fuselatge amb falca, morro en forma de pala, ranures dels muntants i del timó, túnel per a la cabana. |
 | Peça 2: ala de dalt | 180 × 37,6 × 24,8 | Ala igual que la de baix amb llarguer en V, nervis, 8 tirants diagonals, 2 muntants en N i cabana central en V. |
 
-- Pes: uns **12 g** de PLA (8,5 g + 3,8 g, calculat a partir del volum dels STL).
+- Pes: uns **12 g** de PLA (8,5 g + 3,8 g, calculat a partir del volum de les peces fetes a Tinkercad).
 - Les puntes de l'ala es dobleguen per les osques (diedre) i les de la cua, cap amunt, fan de derives.
 - Centre de gravetat: a uns **12 mm** de la vora d'atac (≈ 1/3 de la corda). S'ajusta amb plastilina al morro.
 
@@ -61,11 +59,11 @@ Configurar el pla de treball i la quadrícula · posicionar amb la **Regla** · 
 
 - Els textos són a `js/passos.js`. Cada pas té un `titol`, un `text` i, opcionalment, una captura (`img`) amb
   rectangles vermells (`marques`, en percentatges de la imatge).
-- Per veure-la en local cal un servidor (pel visor 3D): `python3 -m http.server` dins la carpeta i obre `http://localhost:8000`.
+- Per veure-la en local n'hi ha prou d'obrir `index.html` al navegador (o fer `python3 -m http.server` dins la carpeta i obrir `http://localhost:8000`).
 
 ## Crèdits i llicència
 
 - El biplà reprodueix el model *Flying Biplane* publicat a MakerWorld, reconstruït pas a pas amb formes bàsiques de Tinkercad.
-  Aquest repositori no inclou els fitxers originals.
+  Aquest repositori no inclou cap fitxer STL del model: cada alumne el construeix a Tinkercad seguint la guia.
 - Tinkercad és una marca d'Autodesk. Les captures de pantalla s'utilitzen amb finalitat educativa.
 - Textos i captures de la guia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ca) (vegeu `LICENSE.md`).

@@ -25,7 +25,8 @@ const SECCIONS = [
       {
         id: 'inici',
         titol: 'Què farem?',
-        visor: true,
+        img: 'img/c16-peca1-final.jpg',
+        peu: 'La peça 1 (el cos) acabada a Tinkercad. La peça 2 (l\'ala de dalt) s\'hi encaixa a sobre.',
         text: `
           <p>Dissenyaràs amb <b>Tinkercad</b> aquest <b>biplà planador</b> (un avió amb dues ales), l'imprimirem en 3D i
           després el faràs volar. Quan acabis, dissenyaràs <b>el teu propi avió</b> per a la competició de vol de la classe.</p>
@@ -650,9 +651,8 @@ const SECCIONS = [
       {
         id: 'revisa',
         titol: 'Revisa el disseny',
-        visor: true,
         text: `
-          <p>Compara les teves peces amb el model 3D de referència (pots girar-lo). Comprova les mides de cada peça agrupada:</p>
+          <p>Compara les teves peces amb les captures dels passos <i>Agrupa la peça 1</i> i <i>Agrupa la peça 2</i>. Comprova les mides de cada peça agrupada:</p>
           <table class="dades">
             <tr><th>Peça</th><th>Anchura</th><th>Longitud</th><th>Altura</th></tr>
             <tr><td>Peça 1 (cos)</td><td>203</td><td>171.33</td><td>6</td></tr>
@@ -702,7 +702,6 @@ const SECCIONS = [
       {
         id: 'muntar',
         titol: 'Munta i equilibra l\'avió',
-        visor: true,
         text: `
           <ol>
             <li>Desenganxa les peces de la base amb molt de compte (amb una espàtula fina): la pell és molt prima.</li>

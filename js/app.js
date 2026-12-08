@@ -30,7 +30,6 @@
     let h = `<div class="kicker">${st.sec.titol} · Pas ${st.num}</div><h2>${st.titol}</h2>`;
     if (st.valors) h += `<div class="chips">${st.valors.map(([k, v]) => `<span class="chip">${k} <b>${v}</b></span>`).join('')}</div>`;
     h += st.text || '';
-    if (st.visor) h += `<div class="viewer" id="viewer"><span class="hint">Arrossega per girar l'avió · roda per apropar</span></div>`;
     if (st.img) {
       const marks = (st.marques || []).map((m, k) =>
         `<div class="mk" style="left:${m[0]}%;top:${m[1]}%;width:${m[2]}%;height:${m[3]}%"><span>${m[4] || k + 1}</span></div>`).join('');
@@ -57,7 +56,6 @@
       img.onclick = () => openLightbox(img.src);
       img.onerror = () => img.closest('.shot').remove();   // si falta una captura, no es mostra res trencat
     });
-    if (st.visor && window.mostraVisor) window.mostraVisor($('#viewer'));
     markNav();
     window.scrollTo(0, 0);
   }

@@ -138,9 +138,6 @@ table.dades th { background: var(--blue-soft); }
 .donecheck { display: flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer; user-select: none; }
 .donecheck input { width: 20px; height: 20px; accent-color: var(--green); }
 
-.viewer { width: 100%; aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; background: linear-gradient(#e8f1fb, #f8fbff); border: 1px solid var(--line); margin: 8px 0 18px; position: relative; }
-.viewer canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-.viewer .hint { position: absolute; bottom: 8px; left: 12px; font-size: 13px; color: #52606f; background: rgba(255,255,255,.8); padding: 2px 8px; border-radius: 6px; }
 .photo { width: 100%; max-width: 520px; border-radius: var(--radius); box-shadow: var(--shadow); display: block; margin: 8px 0 18px; }
 
 /* lightbox */
